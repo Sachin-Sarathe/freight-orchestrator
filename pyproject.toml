@@ -1,0 +1,36 @@
+[project]
+name = "freight"
+version = "0.1.0"
+description = "Multi-agent cross-border freight orchestration with LangGraph and MCP"
+authors = [
+    { name = "Sachin Sarathe", email = "sachin9899.sarathe@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain-openai>=1.8.10",
+    "langgraph>=1.3.3",
+    "langgraph-checkpoint-sqlite>=3.2.0",
+    "mcp>=2.3.0",
+    "pydantic>=2",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+freight = "freight.cli:main"
+freight-mcp = "freight.mcp_server.server:main"
+
+[build-system]
+requires = ["uv_build>=0.11.16,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]

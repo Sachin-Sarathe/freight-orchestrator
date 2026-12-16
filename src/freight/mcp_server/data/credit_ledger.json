@@ -1,0 +1,5 @@
+{
+  "ACME-MFG":   {"status": "ACTIVE",  "credit_limit_usd": "250000.00", "utilised_usd": "82000.00"},
+  "BETA-IND":   {"status": "ACTIVE",  "credit_limit_usd": "40000.00",  "utilised_usd": "36500.00"},
+  "GAMMA-CHEM": {"status": "ON_HOLD", "credit_limit_usd": "150000.00", "utilised_usd": "10000.00"}
+}

@@ -1,0 +1,19 @@
+{
+  "DE-US": [
+    {"lane_id": "HAM-HOU-SEA-STD", "carrier": "Atlantic Ocean Lines", "mode": "SEA", "transit_days": 24, "rate_per_kg": "1.60", "min_charge": "1200", "dg_classes_accepted": ["1", "2", "3", "4", "5", "6", "8", "9"]},
+    {"lane_id": "HAM-HOU-SEA-EXP", "carrier": "Hanseatic Express", "mode": "SEA", "transit_days": 16, "rate_per_kg": "2.40", "min_charge": "1800", "dg_classes_accepted": ["2", "3", "8", "9"]},
+    {"lane_id": "FRA-IAH-AIR", "carrier": "SkyBridge Cargo", "mode": "AIR", "transit_days": 3, "rate_per_kg": "6.90", "min_charge": "2500", "dg_classes_accepted": ["1", "2", "3", "8", "9"]}
+  ],
+  "CN-DE": [
+    {"lane_id": "SHA-HAM-SEA", "carrier": "Pacific Bridge Marine", "mode": "SEA", "transit_days": 35, "rate_per_kg": "0.95", "min_charge": "900", "dg_classes_accepted": ["2", "3", "8", "9"]},
+    {"lane_id": "CN-EU-RAIL", "carrier": "Silk Corridor Rail", "mode": "RAIL", "transit_days": 19, "rate_per_kg": "1.75", "min_charge": "1500", "dg_classes_accepted": ["9"]},
+    {"lane_id": "PVG-FRA-AIR", "carrier": "SkyBridge Cargo", "mode": "AIR", "transit_days": 4, "rate_per_kg": "5.80", "min_charge": "2200", "dg_classes_accepted": ["3", "8", "9"]}
+  ],
+  "IN-GB": [
+    {"lane_id": "NSA-FXT-SEA", "carrier": "Arabian Sea Carriers", "mode": "SEA", "transit_days": 28, "rate_per_kg": "1.10", "min_charge": "1000", "dg_classes_accepted": ["3", "8", "9"]},
+    {"lane_id": "BOM-LHR-AIR", "carrier": "SkyBridge Cargo", "mode": "AIR", "transit_days": 3, "rate_per_kg": "6.20", "min_charge": "2000", "dg_classes_accepted": ["3", "8", "9"]}
+  ],
+  "US-MX": [
+    {"lane_id": "HOU-MTY-ROAD", "carrier": "Rio Grande Trucking", "mode": "ROAD", "transit_days": 4, "rate_per_kg": "0.85", "min_charge": "600", "dg_classes_accepted": ["2", "3", "8", "9"]}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "list_version": "MOCK-CONSOLIDATED-2026-12-01",
+  "embargoed_countries": {
+    "IR": "Comprehensive embargo (mock OFAC ITSR)",
+    "KP": "Comprehensive embargo (mock OFAC NKSR)",
+    "SY": "Comprehensive embargo (mock)",
+    "CU": "Comprehensive embargo (mock CACR)"
+  },
+  "entities": [
+    {"name": "Volga Petrochemical Trading LLC", "list": "MOCK-OFAC-SDN"},
+    {"name": "Golden Crescent Shipping Co", "list": "MOCK-UN-1718"},
+    {"name": "Meridian Dual-Use Components Ltd", "list": "MOCK-EU-CONSOLIDATED"},
+    {"name": "Arctic Sun Logistics FZE", "list": "MOCK-UK-OFSI"}
+  ]
+}

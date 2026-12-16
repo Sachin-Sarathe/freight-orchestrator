@@ -1,0 +1,20 @@
+{
+  "_note": "Mock subset of the UN Model Regulations / IMDG / IATA DGR. Mode restrictions keyed by primary class.",
+  "un_numbers": {
+    "UN0012": {"class": "1.4", "name": "Cartridges for weapons, inert projectile"},
+    "UN0336": {"class": "1.4", "name": "Fireworks"},
+    "UN1203": {"class": "3", "name": "Gasoline"},
+    "UN1830": {"class": "8", "name": "Sulphuric acid"},
+    "UN1993": {"class": "3", "name": "Flammable liquid, n.o.s."},
+    "UN2794": {"class": "8", "name": "Batteries, wet, filled with acid"},
+    "UN3480": {"class": "9", "name": "Lithium ion batteries"}
+  },
+  "class_rules": {
+    "1": {"allowed_modes": ["SEA", "ROAD"], "surcharge_per_kg": "1.20", "documents": ["IMDG Dangerous Goods Declaration", "Explosives Import Licence", "Container Packing Certificate"]},
+    "2": {"allowed_modes": ["SEA", "ROAD", "RAIL", "AIR"], "surcharge_per_kg": "0.40", "documents": ["Dangerous Goods Declaration"]},
+    "3": {"allowed_modes": ["SEA", "ROAD", "RAIL", "AIR"], "surcharge_per_kg": "0.35", "documents": ["Dangerous Goods Declaration", "Safety Data Sheet"]},
+    "7": {"allowed_modes": ["SEA"], "surcharge_per_kg": "4.00", "documents": ["Radioactive Material Declaration", "Competent Authority Approval"]},
+    "8": {"allowed_modes": ["SEA", "ROAD", "RAIL", "AIR"], "surcharge_per_kg": "0.30", "documents": ["Dangerous Goods Declaration", "Safety Data Sheet"]},
+    "9": {"allowed_modes": ["SEA", "ROAD", "RAIL", "AIR"], "surcharge_per_kg": "0.20", "documents": ["Dangerous Goods Declaration", "UN38.3 Test Summary"]}
+  }
+}
